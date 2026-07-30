@@ -1,7 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.co/api?type=rounded&color=gradient&customColorList=12&height=200&section=header&text=이유리&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35)
-
+![header](https://capsule-render.vercel.app/api?type=blur&color=gradient&customColorList=12&height=230&section=header&text=이유리&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=50)
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2FA8DE&center=true&vCenter=true&width=435&lines=Full-Stack+Developer+%F0%9F%8D%85)
 
 React와 Spring Boot 기반 팀 프로젝트를 통해 프론트엔드와 백엔드를 함께 다루며 성장하고 있습니다.
