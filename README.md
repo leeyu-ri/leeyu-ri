@@ -73,6 +73,7 @@ React와 Spring Boot 기반 팀 프로젝트를 통해 프론트엔드와 백엔
 
 ### 📮 Contact
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://leeyuri.dev)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yuri7534@naver.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/leeyu-ri)
 
