@@ -68,16 +68,6 @@ React와 Spring Boot 기반 팀 프로젝트를 통해 프론트엔드와 백엔
 
 ---
 
-<div align="center">
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=leeyu-ri&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leeyu-ri&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 <div align="center">
 
